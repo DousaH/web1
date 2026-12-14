@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Bootstrap CSS styly -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+
+<!-- 
+    Pocviceni v BNF syntaxi
+    https://www.w3.org/TR/mediaqueries-4/#mq-syntax
+-->
+  
+<div class="container">
+  <!-- Nainstalovat Extension "Live Preview" od Microsoftu -->
+  <main class="py-4 py-lg-5" lang="cs">
+    <header class="bg-dark bg-gradient text-white rounded-4 shadow-sm p-4 p-lg-5 mb-4">
+      <div class="row align-items-center g-4 g-lg-5">
+        <div class="col-lg-6">
+          <h1 class="display-4 fw-bold mb-3">První HTML</h1>
+          <p class="lead text-info mb-3">Tohle je moje první webová stránka.</p>
+          <p class="text-white-50 mb-0">lorel ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        </div>
+        <div class="col-lg-6">
+          <img src="dock.jpg" alt="Můj avatar" width="869" height="511" class="img-fluid rounded-3 w-100">
+        </div>
+      </div>
+    </header>
+
+    <!--
+      U05: Vymysli si jak ma vypadat Tvuj avatar .. klidne muzes pouzit i svoje foto.
+      Do uvodu vloz obrazek sveho avatara, a dopln kratky popisek. Napr.
+
+      Johnny, 16 lety karatista, studuje stredni bojovou skolu v Kladne. Nebezpecny nejen
+      svym nepratelum, ale take sobe.
+    -->
+
+    <!--
+
+      U01: Popis svoje konicky nebo zajmy (klidne i cteni). Zvyrazni nazev ...
+      ... a 1-2 vety, ktere konicek / zajem vystihuji, popisuji.
+    -->
+    <div class="row g-4">
+      <section class="col-md-5 d-flex" aria-labelledby="hobbies-heading">
+        <div class="card flex-fill shadow-sm rounded-4">
+          <div class="card-body p-4">
+            <h2 id="hobbies-heading" class="h4">Moje koníčky</h2>
+            <ol class="list-group list-group-numbered list-group-flush">
+              <li class="list-group-item"><b>Sport</b></li>
+              <li class="list-group-item">Hudba</li>
+              <li class="list-group-item">Programování</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!--
+        U06: Vyber si jednu zajmovou cinnost a udelej o ni samostatnou stranku. Do nove stranky okopiruj uvod tohoto souboru az po <h1>....</h1>,
+        nezapomen uzavrit <body> a <html> tagy.
+
+        Udelej odkaz na ni z teto stranky.
+      -->
+      <section class="col-md-7 d-flex" aria-labelledby="plan-heading">
+        <div class="card flex-fill shadow-sm rounded-4">
+          <div class="card-body p-4">
+            <h2 id="plan-heading" class="h4 mb-3">Plán na týden</h2>
+            <!--
+              U02: Vytvoř tabulku s plánem na týden. Zvyrazni nazev tabulky a sloupců.
+              U03: Pridej do tabulky DALSI sloupec nadepsany "Termin" nebo "Čas" a vypln ho u jednotlivych
+                radku.
+
+              U04: Jestli ma Tvuj krouzek, nebo klub nejake WWW stranky, udelej odkaz na ne.
+              Zvyrazni nazev odkazu a udelej ho klikatelny.
+            -->
+            <div class="table-responsive rounded-3">
+              <table class="table table-striped align-middle mb-0" aria-labelledby="plan-heading">
+                <thead class="table-primary">
+                  <tr>
+                    <th scope="col">Den</th>
+                    <th scope="col">Koníček</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Pondělí</td>
+                    <td>Sport</td>
+                  </tr>
+                  <tr>
+                    <td>Středa</td>
+                    <td>Hudba</td>
+                  </tr>
+                  <tr>
+                    <td>Pátek</td>
+                    <td>Programování</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="py-4">
+      <p class="mb-0">Navštiv <a class="link-primary fw-semibold link-offset-2" href="https://cs.wikipedia.org">Wikipedii</a>.</p>
+    </footer>
+  </main>
+
+  <!-- Tohle je jen na ukazku, skriptovat stranky budeme az casem -->
+  <script type="module" src="/src/start.ts"></script>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+.avatar {
+  float: left;
+  margin: 0px 10px;
+  /* width: auto; */
+  /* max-width: 60%; */
+  margin-left: 20px;
+}
+
+.section {
+  clear: both;
+  display: grid;  /* flex */
+  gap: 16px;
+  margin: 20px 0;
+}
+
+@media (min-width: 600px) {
+  .section {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.panel {
+  padding: 16px;
+  border: 1px solid #aaa;
+  border-radius: 12px;
+}
+
+.panel h2 {
+  margin: 0 0 12px;
+}
+
+.hobbies-panel {
+  /* background-color: #f2f2f2; */
+}
+
+.hobbies {
+  background-color: #f2f2f2;
+  margin: 10px;
+  padding: 0;
+  list-style-position: inside;
+}
+
+.hobbies li {
+  padding: 8px 0;
+}
+
+.hobbies li + li {
+  border-top: 1px solid #ccc;
+}
+
+.weekly-plan {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.weekly-plan th,
+.weekly-plan td {
+  padding: 8px 16px;
+  text-align: left;
+}
+
+.weekly-plan thead {
+  background-color: #d7ebff;
+  color: #000;
+}
+
+.weekly-plan tbody tr {
+  background-color: #fff;
+}
+
+.weekly-plan tbody tr:nth-child(odd) {
+  background-color: #f2f2f2;
+}
