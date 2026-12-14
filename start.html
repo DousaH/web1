@@ -9,7 +9,7 @@
   </style>
 </head>
 <body>
-  <h1>První HTML</h1>
+  <h1></h1>
 
   <!-- Nainstalovat Extension "Live Preview" od Microsoftu -->
 
@@ -28,11 +28,13 @@
     U01: Popis svoje konicky nebo zajmy (klidne i cteni). Zvyrazni nazev ...
     ... a 1-2 vety, ktere konicek / zajem vystihuji, popisuji.
   -->
-  <h2>Moje koníčky</h2>
+  <h2>O mě (spíše o psovy)</h2>
+  <hr>
+  <h3>moje záliby</h3>
   <ul>
-    <li>Sport</li>
-    <li>Hudba</li>
-    <li>Programování</li>
+    <li>hraní</li>
+    <li>programování</li>
+    <li>hození na procházky se psem</li>
   </ul>
 
   <!-- 
@@ -41,8 +43,65 @@
 
     Udelej odkaz na ni z teto stranky.
    -->
+<hr>
+<h4>můj pes</h4>
+  <h5>jmenuje se Dash a je to 3 letý belgický ovčák<br>a mám ho strašně rád</h5>
+  
+  <h4>proč ho mám tak rád : </h4>
+   <ol>
+    <li>vždy ke mě příjde když jsem smutný</li>
+    <li>dobře se s ním přetahuje</li>
+    <li>rád s ním procvičuji různé poveli</li>
+   </ol>
+  
+<hr>
 
-  <h2>Plán na týden</h2>
+<h4>jak moc se mi na něm se mi tyto činnosti líbí :</h4>
+
+  <table>
+    <thead>
+        <tr>
+            <th>činnost</th>
+            <th>body</th>
+        </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>hraní si semnou</td>
+        <td>10/10</td>
+      </tr>
+      <tr>
+        <td>náhodné štěkání <br>uprostřed noci</td>
+        <td>3/10</td>
+      </tr>
+      <tr>
+        <td>neposlušnost</td>
+        <td>0/10</td>
+      </tr>
+      <tr>
+        <td>skákání na návštěvu</td>
+        <td>5/10</td>
+      </tr>
+      <tr>
+        <td>strkání do mé <br>ruky při hraní</td>
+        <td>2/10</td>
+      </tr>
+      <tr>
+        <td>přitulení se ke mě</td>
+        <td>10/10</td>
+      </tr>
+    </tbody>
+
+  </table>
+  
+  <hr>
+  
+  <h2>Toto je on : </h2>
+  
+  <img src="Dash.IMG.jpeg" width="70%"/>
+<h5>(kulíšek)</h5>
+<hr>
+
   <!-- 
     U02: Vytvoř tabulku s plánem na týden. Zvyrazni nazev tabulky a sloupců.
     U03: Pridej do tabulky DALSI sloupec nadepsany "Termin" nebo "Čas" a vypln ho u jednotlivych
@@ -51,33 +110,7 @@
     U04: Jestli ma Tvuj krouzek, nebo klub nejake WWW stranky, udelej odkaz na ne. 
     Zvyrazni nazev odkazu a udelej ho klikatelny.
   -->
-  <table>
-    <thead>
-      <tr>
-        <th scope="col">Den</th>
-        <th scope="col">Koníček</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Pondělí</td>
-        <td>Sport</td>
-      </tr>
-      <tr>
-        <td>Středa</td>
-        <td>Hudba</td>
-      </tr>
-      <tr>
-        <td>Pátek</td>
-        <td>Programování</td>
-      </tr>
-    </tbody>
-  </table>
-
-  <p>
-    Navštiv <a href="https://cs.wikipedia.org">Wikipedii</a>.
-  </p>
-
+  
   <!-- Tohle je jen na ukazku, skriptovat stranky budeme az casem -->
   <script type="module" src="/src/start.ts"></script>
 </body>
