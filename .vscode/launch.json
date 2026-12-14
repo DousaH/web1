@@ -11,6 +11,15 @@
       "preLaunchTask": "Start development server"
     },
     {
+      "name": "Debug bootstrap1.html",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://127.0.0.1:5173/bootstrap.html",
+      "webRoot": "${workspaceFolder}",
+      "sourceMaps": true,
+      "preLaunchTask": "Start development server"
+    },
+    {
       "name": "Debug counter.html",
       "type": "chrome",
       "request": "launch",

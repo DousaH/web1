@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moje první stránka</title>
+  <link rel="stylesheet" href="second.css">
+</head>
+<body>
+  <h1>První HTML</h1>
+
+  <!-- Nainstalovat Extension "Live Preview" od Microsoftu -->
+  <img src="vilem-tell-katapult.png" alt="Vilem Tell" class="avatar">
+  <p>Tohle je moje první webová stránka.</p>
+  lorel ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+  
+  <!--
+    U05: Vymysli si jak ma vypadat Tvuj avatar .. klidne muzes pouzit i svoje foto.
+    Do uvodu vloz obrazek sveho avatara, a dopln kratky popisek. Napr.
+
+    Johnny, 16 lety karatista, studuje stredni bojovou skolu v Kladne. Nebezpecny nejen
+    svym nepratelum, ale take sobe.
+  -->
+
+  <!-- 
+  
+    U01: Popis svoje konicky nebo zajmy (klidne i cteni). Zvyrazni nazev ...
+    ... a 1-2 vety, ktere konicek / zajem vystihuji, popisuji.
+  -->
+  <div class="section">
+    <div class="panel hobbies-panel">
+      <h2>Moje koníčky</h2>
+      <ol class="hobbies">
+        <li><b>Sport</b></li>
+        <li>Hudba</li>
+        <li>Programování</li>
+      </ol>
+    </div>
+
+    <!-- 
+      U06: Vyber si jednu zajmovou cinnost a udelej o ni samostatnou stranku. Do nove stranky okopiruj uvod tohoto souboru az po <h1>....</h1>,
+      nezapomen uzavrit <body> a <html> tagy.
+
+      Udelej odkaz na ni z teto stranky.
+     -->
+
+    <div class="panel">
+      <h2>Plán na týden</h2>
+      <!-- 
+        U02: Vytvoř tabulku s plánem na týden. Zvyrazni nazev tabulky a sloupců.
+        U03: Pridej do tabulky DALSI sloupec nadepsany "Termin" nebo "Čas" a vypln ho u jednotlivych
+        radku.
+
+        U04: Jestli ma Tvuj krouzek, nebo klub nejake WWW stranky, udelej odkaz na ne. 
+        Zvyrazni nazev odkazu a udelej ho klikatelny.
+      -->
+      <table class="weekly-plan">
+        <thead>
+          <tr>
+            <th scope="col">Den</th>
+            <th scope="col">Koníček</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Pondělí</td>
+            <td>Sport</td>
+          </tr>
+          <tr>
+            <td>Středa</td>
+            <td>Hudba</td>
+          </tr>
+          <tr>
+            <td>Pátek</td>
+            <td>Programování</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <p>
+    Navštiv <a href="https://cs.wikipedia.org">Wikipedii</a>.
+  </p>
+
+  <!-- Tohle je jen na ukazku, skriptovat stranky budeme az casem -->
+  <script type="module" src="/src/start.ts"></script>
+</body>
+</html>
